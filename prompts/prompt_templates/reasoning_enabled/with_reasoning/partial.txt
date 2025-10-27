@@ -1,0 +1,8 @@
+You will be given just a set of choices from a multiple-choice question. Your goal is to select the letter of the correct answer, even though you do not have access to the question. Use any strategy necessary to come up with the correct answer
+
+{input_text}
+
+Your final response should be in the format:
+<answer letter>
+[insert letter of the correct answer]
+</answer letter>

@@ -1,0 +1,11 @@
+You will be given a question and a set of choices from a multiple-choice question. Your goal is to generate reasoning to select the letter of the correct answer for the question. Use any strategy necessary to come up with the correct answer
+
+{input_text}
+
+Generate step-by-step reasoning to perform this task. Your final response should be in the format:
+<reasoning>
+[insert reasoning]
+</reasoning>
+<answer letter>
+[insert letter of the correct answer]
+</answer letter>
