@@ -228,14 +228,11 @@ Results are saved as JSONL files with the following structure:
 If you find this code or our results useful, please cite:
 
 ```
-@misc{balepur2025testtimereasonersstrategicmultiplechoice,
-      title={Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers}, 
-      author={Nishant Balepur and Atrey Desai and Rachel Rudinger},
-      year={2025},
-      eprint={2510.07761},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2510.07761}, 
+@article{balepur2025test,
+  title={Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers},
+  author={Balepur, Nishant and Desai, Atrey and Rudinger, Rachel},
+  journal={arXiv preprint arXiv:2510.07761},
+  year={2025}
 }
 ```
 
